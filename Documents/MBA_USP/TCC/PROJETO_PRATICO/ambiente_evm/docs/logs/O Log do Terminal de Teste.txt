@@ -1,0 +1,518 @@
+O Windows PowerShell
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+Instale o PowerShell mais recente para obter novos recursos e aprimoramentos! https://aka.ms/PSWindows
+
+PS C:\WINDOWS\System32> cd "C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm"
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npm init -y
+Wrote to C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\package.json:
+
+{
+  "name": "ambiente_evm",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.7",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.2",
+    "@types/node": "^22.19.7",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.1.5",
+    "typescript": "~5.8.0",
+    "viem": "^2.45.1"
+  },
+  "description": "This project showcases a Hardhat 3 Beta project using the native Node.js test runner (`node:test`) and the `viem` library for Ethereum interactions.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "dependencies": {
+    "abitype": "^1.2.3",
+    "adm-zip": "^0.4.16",
+    "aes-js": "^4.0.0-beta.5",
+    "ansi-colors": "^4.1.3",
+    "ansi-regex": "^5.0.1",
+    "ansi-styles": "^5.2.0",
+    "bn.js": "^5.2.2",
+    "brorand": "^1.1.0",
+    "cbor2": "^1.12.0",
+    "chalk": "^5.6.2",
+    "chokidar": "^4.0.3",
+    "color-convert": "^2.0.1",
+    "color-name": "^1.1.4",
+    "debug": "^4.4.3",
+    "diff-sequences": "^29.6.3",
+    "elliptic": "^6.6.1",
+    "enquirer": "^2.4.1",
+    "env-paths": "^2.2.1",
+    "esbuild": "^0.27.2",
+    "ethereum-cryptography": "^2.2.1",
+    "ethers": "^6.16.0",
+    "eventemitter3": "^5.0.1",
+    "fast-equals": "^5.4.0",
+    "get-tsconfig": "^4.13.1",
+    "has-flag": "^4.0.0",
+    "hash.js": "^1.1.7",
+    "hmac-drbg": "^1.0.1",
+    "immer": "^10.0.2",
+    "inherits": "^2.0.4",
+    "isows": "^1.0.7",
+    "jest-diff": "^29.7.0",
+    "jest-get-type": "^29.6.3",
+    "js-sha3": "^0.8.0",
+    "json-stream-stringify": "^3.1.6",
+    "json-stringify-safe": "^5.0.1",
+    "json5": "^2.2.3",
+    "kleur": "^3.0.3",
+    "lodash-es": "^4.17.21",
+    "micro-eth-signer": "^0.14.0",
+    "micro-packed": "^0.7.3",
+    "minimalistic-assert": "^1.0.1",
+    "minimalistic-crypto-utils": "^1.0.1",
+    "minimist": "^1.2.8",
+    "ms": "^2.1.3",
+    "ndjson": "^2.0.0",
+    "ox": "^0.11.3",
+    "p-map": "^7.0.4",
+    "pretty-format": "^29.7.0",
+    "prompts": "^2.4.2",
+    "react-is": "^18.3.1",
+    "readable-stream": "^3.6.2",
+    "readdirp": "^4.1.2",
+    "resolve-pkg-maps": "^1.0.0",
+    "resolve.exports": "^2.0.3",
+    "rfdc": "^1.4.1",
+    "safe-buffer": "^5.2.1",
+    "semver": "^7.7.3",
+    "sisteransi": "^1.0.5",
+    "split2": "^3.2.2",
+    "string_decoder": "^1.3.0",
+    "strip-ansi": "^6.0.1",
+    "supports-color": "^7.2.0",
+    "through2": "^4.0.2",
+    "tslib": "^2.7.0",
+    "tsx": "^4.21.0",
+    "tunnel": "^0.0.6",
+    "undici": "^5.29.0",
+    "undici-types": "^6.21.0",
+    "util-deprecate": "^1.0.2",
+    "ws": "^8.17.1",
+    "zod": "^3.25.76"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
+
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npm install --save-dev hardhat
+
+changed 10 packages, and audited 175 packages in 31s
+
+55 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (8 low, 7 moderate)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat init
+Error HHE404: Task "init" not found
+
+For more info go to https://hardhat.org/HHE404 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat
+Hardhat version 3.1.7
+
+Usage: hardhat [GLOBAL OPTIONS] <TASK> [SUBTASK] [TASK OPTIONS] [--] [TASK ARGUMENTS]
+
+AVAILABLE TASKS:
+
+  build                         Build project
+  clean                         Clear the cache and delete all artifacts
+  compile                       Build project (alias for build)
+  console                       Open a hardhat console
+  flatten                       Flatten and print contracts and their dependencies
+  node                          Start a JSON-RPC server on top of Hardhat Network
+  run                           Run a user-defined script after compiling the project
+  telemetry                     Display and modify telemetry settings
+  test                          Run all tests
+  verify                        Verify a contract on all supported explorers
+
+AVAILABLE SUBTASKS:
+
+  ignition deploy               Deploy a module to the specified network
+  ignition deployments          List all deployment IDs
+  ignition migrate              Migrate artifacts to the new Hardhat 3 format
+  ignition status               Show the current status of a deployment
+  ignition track-tx             Track a transaction that is missing from a given deployment. Only use if a Hardhat Ignition error message suggests to do so
+  ignition transactions         Show all transactions for a given deployment
+  ignition verify               Verify contracts from a deployment against the configured block explorers
+  ignition visualize            Visualize a module as an HTML report
+  ignition wipe                 Reset a deployment's future to allow rerunning
+  keystore change-password      Change the password for the keystore
+  keystore delete               Delete a key from the keystore
+  keystore get                  Get a value given a key
+  keystore list                 List all keys in the keystore
+  keystore path                 Display the path where the keystore is stored
+  keystore set                  Set a new value in the keystore associated with the specified key
+  test nodejs                   Runs tests using the NodeJS test runner
+  test solidity                 Run the Solidity tests
+  verify blockscout             Verify a contract on Blockscout
+  verify etherscan              Verify a contract on Etherscan
+  verify sourcify               Verify a contract on Sourcify
+
+GLOBAL OPTIONS:
+
+  --build-profile               The build profile to use
+  --config                      A Hardhat config file
+  --coverage                    Enables code coverage
+  --gas-stats                   Collects and displays gas usage statistics for all function calls during tests
+  --help, -h                    Show this message, or a task's help if its name is provided
+  --init                        Initializes a Hardhat project
+  --network                     The network to connect to
+  --show-stack-traces           Show stack traces (always enabled on CI servers)
+  --version                     Show the version of hardhat
+
+To get help for a specific task run: npx hardhat <TASK> [SUBTASK] --help
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat --init
+
+ █████  █████                         ███  ███                  ███      ██████
+░░███  ░░███                         ░███ ░███                 ░███     ███░░███
+ ░███   ░███   ██████  ████████   ███████ ░███████    ██████  ███████  ░░░  ░███
+ ░██████████  ░░░░░███░░███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░      ████░
+ ░███░░░░███   ███████ ░███ ░░░ ░███ ░███ ░███ ░███   ███████  ░███      ░░░░███
+ ░███   ░███  ███░░███ ░███     ░███ ░███ ░███ ░███  ███░░███  ░███ ███ ███ ░███
+ █████  █████░░███████ █████    ░░███████ ████ █████░░███████  ░░█████ ░░██████
+░░░░░  ░░░░░  ░░░░░░░ ░░░░░      ░░░░░░░ ░░░░ ░░░░░  ░░░░░░░    ░░░░░   ░░░░░░
+
+👷 Welcome to Hardhat v3.1.7 👷
+
+√ Which version of Hardhat would you like to use? · hardhat-3
+√ Where would you like to initialize the project?
+
+Please provide either a relative or an absolute path: · .
+Error HHE10: You are trying to initialize a project inside an existing Hardhat project. The path to the project's configuration file is: C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\hardhat.config.ts.
+
+For more info go to https://hardhat.org/HHE10 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item hardhat.config.ts -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat --init
+
+ █████  █████                         ███  ███                  ███      ██████
+░░███  ░░███                         ░███ ░███                 ░███     ███░░███
+ ░███   ░███   ██████  ████████   ███████ ░███████    ██████  ███████  ░░░  ░███
+ ░██████████  ░░░░░███░░███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░      ████░
+ ░███░░░░███   ███████ ░███ ░░░ ░███ ░███ ░███ ░███   ███████  ░███      ░░░░███
+ ░███   ░███  ███░░███ ░███     ░███ ░███ ░███ ░███  ███░░███  ░███ ███ ███ ░███
+ █████  █████░░███████ █████    ░░███████ ████ █████░░███████  ░░█████ ░░██████
+░░░░░  ░░░░░  ░░░░░░░ ░░░░░      ░░░░░░░ ░░░░ ░░░░░  ░░░░░░░    ░░░░░   ░░░░░░
+
+👷 Welcome to Hardhat v3.1.7 👷
+
+√ Which version of Hardhat would you like to use? · hardhat-3
+√ Where would you like to initialize the project?
+
+Please provide either a relative or an absolute path: · .
+√ What type of project would you like to initialize? · node-test-runner-viem
+√ The following files already exist in the workspace:
+- .gitignore
+- contracts\Counter.sol
+- contracts\Counter.t.sol
+- ignition\modules\Counter.ts
+- README.md
+- scripts\send-op-tx.ts
+- test\Counter.ts
+- tsconfig.json
+
+Do you want to overwrite them? (y/N) · true
+✨ Template files copied ✨
+Error HHE100: An internal invariant was violated: All dependencies of the template should have valid versions
+
+For more info go to https://hardhat.org/HHE100 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item package.json, package-lock.json -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item -Recurse -Force contracts, ignition, test -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat --init
+
+ █████  █████                         ███  ███                  ███      ██████
+░░███  ░░███                         ░███ ░███                 ░███     ███░░███
+ ░███   ░███   ██████  ████████   ███████ ░███████    ██████  ███████  ░░░  ░███
+ ░██████████  ░░░░░███░░███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░      ████░
+ ░███░░░░███   ███████ ░███ ░░░ ░███ ░███ ░███ ░███   ███████  ░███      ░░░░███
+ ░███   ░███  ███░░███ ░███     ░███ ░███ ░███ ░███  ███░░███  ░███ ███ ███ ░███
+ █████  █████░░███████ █████    ░░███████ ████ █████░░███████  ░░█████ ░░██████
+░░░░░  ░░░░░  ░░░░░░░ ░░░░░      ░░░░░░░ ░░░░ ░░░░░  ░░░░░░░    ░░░░░   ░░░░░░
+
+👷 Welcome to Hardhat v3.1.7 👷
+
+√ Which version of Hardhat would you like to use? · hardhat-3
+√ Where would you like to initialize the project?
+
+Please provide either a relative or an absolute path: · .
+Error HHE10: You are trying to initialize a project inside an existing Hardhat project. The path to the project's configuration file is: C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\hardhat.config.ts.
+
+For more info go to https://hardhat.org/HHE10 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item hardhat.config.ts -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item package.json, package-lock.json -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item -Recurse -Force contracts, ignition, test, scripts -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat --init
+
+ █████  █████                         ███  ███                  ███      ██████
+░░███  ░░███                         ░███ ░███                 ░███     ███░░███
+ ░███   ░███   ██████  ████████   ███████ ░███████    ██████  ███████  ░░░  ░███
+ ░██████████  ░░░░░███░░███░░███ ███░░███ ░███░░███  ░░░░░███░░░███░      ████░
+ ░███░░░░███   ███████ ░███ ░░░ ░███ ░███ ░███ ░███   ███████  ░███      ░░░░███
+ ░███   ░███  ███░░███ ░███     ░███ ░███ ░███ ░███  ███░░███  ░███ ███ ███ ░███
+ █████  █████░░███████ █████    ░░███████ ████ █████░░███████  ░░█████ ░░██████
+░░░░░  ░░░░░  ░░░░░░░ ░░░░░      ░░░░░░░ ░░░░ ░░░░░  ░░░░░░░    ░░░░░   ░░░░░░
+
+👷 Welcome to Hardhat v3.1.7 👷
+
+√ Which version of Hardhat would you like to use? · hardhat-3
+√ Where would you like to initialize the project?
+
+Please provide either a relative or an absolute path: · .
+√ What type of project would you like to initialize? · node-test-runner-viem
+√ The following files already exist in the workspace:
+- .gitignore
+- README.md
+- tsconfig.json
+
+Do you want to overwrite them? (y/N) · true
+✨ Template files copied ✨
+√ You need to install the necessary dependencies using the following command:
+npm install --save-dev "hardhat@^3.1.7" "@nomicfoundation/hardhat-toolbox-viem@^5.0.2" "@nomicfoundation/hardhat-ignition@^3.0.7" "@types/node@^22.8.5" "forge-std@foundry-rs/forge-std#v1.9.4" "typescript@~5.8.0" "viem@^2.43.0"
+
+Do you want to run it now? (Y/n) · true
+
+npm install --save-dev "hardhat@^3.1.7" "@nomicfoundation/hardhat-toolbox-viem@^5.0.2" "@nomicfoundation/hardhat-ignition@^3.0.7" "@types/node@^22.8.5" "forge-std@foundry-rs/forge-std#v1.9.4" "typescript@~5.8.0" "viem@^2.43.0"
+
+changed 1 package, and audited 175 packages in 24s
+
+55 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (8 low, 7 moderate)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+✨ Dependencies installed ✨
+Give Hardhat a star on Github if you're enjoying it! ⭐️✨
+
+     https://github.com/NomicFoundation/hardhat
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npm install @openzeppelin/contracts
+
+added 1 package, and audited 176 packages in 2s
+
+55 packages are looking for funding
+  run `npm fund` for details
+
+15 vulnerabilities (8 low, 7 moderate)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat compile
+Downloading solc 0.8.28
+Downloading solc 0.8.28 (WASM build)
+
+Compiled 1 Solidity file with solc 0.8.28 (evm target: cancun)
+Error HHE902: There was an error while resolving the import "./Counter.sol" from ".\contracts\Counter.t.sol":
+
+The file contracts/Counter.sol doesn't exist within the project.
+
+For more info go to https://hardhat.org/HHE902 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item contracts\Counter.t.sol -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item test\Counter.ts -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> Remove-Item ignition\modules\Counter.ts -ErrorAction SilentlyContinue
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat compile
+No contracts to compile
+No Solidity tests to compile
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat clean
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat compile
+
+Compiled 1 Solidity file with solc 0.8.28 (evm target: cancun)
+No Solidity tests to compile
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat ignition deploy ./ignition/modules/CredentialModule.ts --network localhost
+
+Error HHE10115 in plugin hardhat-ignition: Could not find a module file at the path: "./ignition/modules/CredentialModule.ts"
+
+For more info go to https://hardhat.org/HHE10115 or run Hardhat with --show-stack-traces
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat ignition deploy ./ignition/modules/CredentialModule.ts --network localhost
+Hardhat Ignition 🚀
+
+Deploying [ CredentialModule ]
+
+Batch #1
+  Executed CredentialModule#CredentialSBT
+
+[ CredentialModule ] successfully deployed 🚀
+
+Deployed Addresses
+
+CredentialModule#CredentialSBT - 0x5FbDB2315678afecb367f032d93F642f64180aa3
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat run scripts/test-sbt.ts --network localhost
+
+
+
+--- INICIANDO VALIDAÇÃO TÉCNICA (SBT) ---
+
+1. Emitindo credencial para o Aluno 1...
+ContractFunctionExecutionError: Invalid parameters were provided to the RPC method.
+Double check you have provided the correct parameters.
+
+URL: http://127.0.0.1:8545
+Request body: {"method":"eth_sendRawTransaction","params":["0x02f8f282053901843b9aca00847a30848083018523945fbdb2315678afecb367f032d93f642f64180aa380b88490c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350c001a0dfde0493225551a5da2e2e219e935dfed616fca6595bf8c594386210bf5bca3ea062b50ac93e90f8adf860c11076145a0472fc4fcf9e23582dd4fa7b5d9a6d0114"]}
+
+Request Arguments:
+  from:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+  to:    0x5FbDB2315678afecb367f032d93F642f64180aa3
+  data:  0x90c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350
+
+Contract Call:
+  address:   0x5FbDB2315678afecb367f032d93F642f64180aa3
+  function:  issueCredential(address student, string courseName)
+  args:                     (0x70997970C51812dc3A010C7d01b50e0d17dc79C8, MBA Engenharia de Software - USP)
+  sender:    0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+
+Docs: https://viem.sh/docs/contract/writeContract
+Details: Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337
+Version: viem@2.45.1
+    at getContractError (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\utils\errors\getContractError.ts:81:10)
+    at AsyncFunction.internal (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\actions\wallet\writeContract.ts:241:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async main (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\scripts\test-sbt.ts:38:16) {
+  cause: TransactionExecutionError: Invalid parameters were provided to the RPC method.
+  Double check you have provided the correct parameters.
+
+  URL: http://127.0.0.1:8545
+  Request body: {"method":"eth_sendRawTransaction","params":["0x02f8f282053901843b9aca00847a30848083018523945fbdb2315678afecb367f032d93f642f64180aa380b88490c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350c001a0dfde0493225551a5da2e2e219e935dfed616fca6595bf8c594386210bf5bca3ea062b50ac93e90f8adf860c11076145a0472fc4fcf9e23582dd4fa7b5d9a6d0114"]}
+
+  Request Arguments:
+    from:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+    to:    0x5FbDB2315678afecb367f032d93F642f64180aa3
+    data:  0x90c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350
+
+  Details: Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337
+  Version: viem@2.45.1
+      at getTransactionError (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\utils\errors\getTransactionError.ts:44:10)
+      at sendTransaction (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\actions\wallet\sendTransaction.ts:366:11)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async AsyncFunction.internal (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\actions\wallet\writeContract.ts:230:14)
+      at async main (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\scripts\test-sbt.ts:38:16) {
+    cause: InvalidParamsRpcError: Invalid parameters were provided to the RPC method.
+    Double check you have provided the correct parameters.
+
+    URL: http://127.0.0.1:8545
+    Request body: {"method":"eth_sendRawTransaction","params":["0x02f8f282053901843b9aca00847a30848083018523945fbdb2315678afecb367f032d93f642f64180aa380b88490c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350c001a0dfde0493225551a5da2e2e219e935dfed616fca6595bf8c594386210bf5bca3ea062b50ac93e90f8adf860c11076145a0472fc4fcf9e23582dd4fa7b5d9a6d0114"]}
+
+    Details: Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337
+    Version: viem@2.45.1
+        at withRetry.delay.count.count (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\utils\buildRequest.ts:167:25)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async attemptRetry (C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm\node_modules\viem\utils\promise\withRetry.ts:44:22) {
+      details: 'Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337',
+      docsPath: undefined,
+      metaMessages: [Array],
+      shortMessage: 'Invalid parameters were provided to the RPC method.\n' +
+        'Double check you have provided the correct parameters.',
+      version: '2.45.1',
+      code: -32602,
+      [cause]: [RpcRequestError]
+    },
+    details: 'Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337',
+    docsPath: undefined,
+    metaMessages: [
+      'URL: http://127.0.0.1:8545',
+      'Request body: {"method":"eth_sendRawTransaction","params":["0x02f8f282053901843b9aca00847a30848083018523945fbdb2315678afecb367f032d93f642f64180aa380b88490c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350c001a0dfde0493225551a5da2e2e219e935dfed616fca6595bf8c594386210bf5bca3ea062b50ac93e90f8adf860c11076145a0472fc4fcf9e23582dd4fa7b5d9a6d0114"]}',
+      ' ',
+      'Request Arguments:',
+      '  from:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\n' +
+        '  to:    0x5FbDB2315678afecb367f032d93F642f64180aa3\n' +
+        '  data:  0x90c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350'
+    ],
+    shortMessage: 'Invalid parameters were provided to the RPC method.\n' +
+      'Double check you have provided the correct parameters.',
+    version: '2.45.1'
+  },
+  details: 'Trying to send a raw transaction with an invalid chainId. The expected chainId is 31337',
+  docsPath: '/docs/contract/writeContract',
+  metaMessages: [
+    'URL: http://127.0.0.1:8545',
+    'Request body: {"method":"eth_sendRawTransaction","params":["0x02f8f282053901843b9aca00847a30848083018523945fbdb2315678afecb367f032d93f642f64180aa380b88490c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350c001a0dfde0493225551a5da2e2e219e935dfed616fca6595bf8c594386210bf5bca3ea062b50ac93e90f8adf860c11076145a0472fc4fcf9e23582dd4fa7b5d9a6d0114"]}',
+    ' ',
+    'Request Arguments:',
+    '  from:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266\n' +
+      '  to:    0x5FbDB2315678afecb367f032d93F642f64180aa3\n' +
+      '  data:  0x90c7c49c00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000204d424120456e67656e686172696120646520536f667477617265202d20555350',
+    ' ',
+    'Contract Call:',
+    '  address:   0x5FbDB2315678afecb367f032d93F642f64180aa3\n' +
+      '  function:  issueCredential(address student, string courseName)\n' +
+      '  args:                     (0x70997970C51812dc3A010C7d01b50e0d17dc79C8, MBA Engenharia de Software - USP)\n' +
+      '  sender:    0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
+  ],
+  shortMessage: 'Invalid parameters were provided to the RPC method.\n' +
+    'Double check you have provided the correct parameters.',
+  version: '2.45.1',
+  abi: [
+    {
+      name: 'issueCredential',
+      type: 'function',
+      stateMutability: 'nonpayable',
+      inputs: [Array],
+      outputs: []
+    }
+  ],
+  args: [
+    '0x70997970C51812dc3A010C7d01b50e0d17dc79C8',
+    'MBA Engenharia de Software - USP'
+  ],
+  contractAddress: '0x5FbDB2315678afecb367f032d93F642f64180aa3',
+  formattedArgs: undefined,
+  functionName: 'issueCredential',
+  sender: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
+}
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat ignition deploy ./ignition/modules/CredentialModule.ts --network localhost
+
+[ CredentialModule ] Nothing new to deploy based on previous execution stored in .\ignition\deployments\chain-31337
+
+Deployed Addresses
+
+CredentialModule#CredentialSBT - 0x5FbDB2315678afecb367f032d93F642f64180aa3
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat ignition deploy ./ignition/modules/CredentialModule.ts --network localhost
+[ CredentialModule ] Nothing new to deploy based on previous execution stored in .\ignition\deployments\chain-31337
+
+Deployed Addresses
+
+CredentialModule#CredentialSBT - 0x5FbDB2315678afecb367f032d93F642f64180aa3
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm> npx hardhat run scripts/test-sbt.ts --network localhost
+
+
+
+--- INICIANDO VALIDAÇÃO TÉCNICA: PROJETO SBT (USP/ESALQ) ---
+
+1. Emitindo credencial imutável para o Aluno 1...
+✅ Credencial registrada no bloco! Hash: 0x7a3a51d634846f6a4454ce8afe3669ae4442e560aa52df4b84f9742a03fa4a8c
+
+2. Testando regra de segurança: Intransferibilidade do diploma...
+✅ SUCESSO: A blockchain bloqueou a tentativa de fraude!
+Motivo: Regra Soulbound Token (SBT) aplicada com sucesso.
+
+--- MARCO DE RESULTADOS PRELIMINARES CONCLUÍDO ---
+PS C:\Users\User\Documents\MBA_USP\TCC\PROJETO_PRATICO\ambiente_evm>
